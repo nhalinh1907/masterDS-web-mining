@@ -33,7 +33,8 @@
 
 ```bash
 python -m venv .venv && source .venv/bin/activate
-pip install -r requirements.txt
+pip install -r requirements.txt         # đủ cho baseline, LSI, đánh giá
+# pip install -r requirements-neural.txt  # thêm khi làm dense / cross-encoder / doc2query
 python scripts/prepare_data.py          # tải Cranfield qua ir_datasets, xuất data/processed/
 pytest -q                               # toàn bộ unit test phải xanh
 python scripts/run_experiment.py --config configs/bm25.yaml --split dev

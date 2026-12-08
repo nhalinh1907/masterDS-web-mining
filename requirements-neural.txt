@@ -1,0 +1,6 @@
+# Only for dense retrieval (P1), cross-encoder and doc2query (P3). Pulls in PyTorch.
+# No GPU? Install the CPU build first:
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+-r requirements.txt
+sentence-transformers==6.3.0
+transformers==5.20.2

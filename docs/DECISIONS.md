@@ -27,6 +27,7 @@ Mỗi quyết định mới thêm một dòng vào bảng §2 kèm ngày, ngư�
 | D-14 | Có `CLAUDE.md` duy nhất ở gốc repo, không tạo file lồng nhau | KN | §4 bên dưới | 05/12/2026 |
 | D-15 | Biến thể idf của BM25 | MỞ — chốt ở BASE-02 | TECHNICAL_ARCHITECTURE §4 | — |
 | D-16 | P3 chọn doc2query hay cross-encoder | MỞ — chốt ở DOC-01 | Pilot đo thời gian thật | — |
+| D-17 | Tách phụ thuộc neural (`sentence-transformers`, `transformers`, kéo theo PyTorch) sang `requirements-neural.txt` | CHỐT | Người dùng yêu cầu; phần baseline, LSI, đánh giá không cần PyTorch | 08/12/2026 |
 
 ## 3. Câu hỏi mở
 

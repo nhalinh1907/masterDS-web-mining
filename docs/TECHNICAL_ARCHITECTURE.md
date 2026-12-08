@@ -155,6 +155,7 @@ ir-hybrid/
 ├── README.md                  # giới thiệu, cài đặt, lệnh chạy
 ├── CLAUDE.md                  # hướng dẫn cho coding agent
 ├── requirements.txt           # phiên bản cố định (SETUP-01)
+├── requirements-neural.txt    # sentence-transformers, transformers (PyTorch)
 ├── pyproject.toml             # cấu hình package irh, ruff, pytest
 ├── .gitignore                 # data/raw, data/processed, artifacts/, .venv
 ├── configs/                   # mỗi thực nghiệm một YAML
